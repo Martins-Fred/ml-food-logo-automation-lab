@@ -5,8 +5,8 @@ and file automation with imaginary food brands. The program draws simple logos
 with Pillow and saves a PNG, a thumbnail, and a JSON manifest.
 
 This is a local, procedural demo—not a trained AI image model. Its small text
-tokenizer is also a teaching example: it gives words and punctuation toy IDs
-for the manifest, but those IDs do not create or influence the image.
+tokenizer assigns toy IDs to words and punctuation for the manifest; those IDs
+do not create or influence the image.
 
 ## Set up
 
@@ -55,4 +55,4 @@ Run the unit tests from the repository root:
 
 ```powershell
 python -m unittest discover -s tests -v
-``n
+```

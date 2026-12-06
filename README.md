@@ -41,15 +41,12 @@ python -m food_logo_lab --batch examples/brands.json --output-dir output/brands
 Each entry needs a `name` and `food`; `style` is optional and defaults to
 `garden`.
 
-## Learn by building
+## Human + AI, side by side
 
-1. Run a command and inspect the generated image and JSON manifest.
-2. Change a brand name and compare its `tokens`, `token_ids`, and vocabulary
-   in the manifest.
-3. Change a color in `food_logo_lab/generator.py` and generate the logo again.
-4. Add a brand in `examples/brands.json` and try batch generation.
-
-The drawing and image-resizing steps are repeatable Python code. A future
+This project reflects an AI-native development workflow: people bring the
+ideas and direction, while AI can help explore changes and iterate on the code.
+The logo drawing and image-resizing steps remain repeatable Python code. The
+tokenizer adds toy IDs to the manifest and does not influence the image; a
 trained image model would be a separate project.
 
 ## Tests
@@ -58,4 +55,4 @@ Run the unit tests from the repository root:
 
 ```powershell
 python -m unittest discover -s tests -v
-```
+``n

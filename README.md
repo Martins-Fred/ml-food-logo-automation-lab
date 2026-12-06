@@ -8,6 +8,10 @@ This is a local, procedural demo—not a trained AI image model. Its small text
 tokenizer assigns toy IDs to words and punctuation for the manifest; those IDs
 do not create or influence the image.
 
+Sample output from the Python CLI:
+
+![Sunny Spoon tomato logo generated procedurally by the Python CLI](assets/sample-logo.png)
+
 ## Set up
 
 From the repository root, create and activate a virtual environment, then

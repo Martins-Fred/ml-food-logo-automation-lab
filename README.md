@@ -47,11 +47,12 @@ Each entry needs a `name` and `food`; `style` is optional and defaults to
 
 ## Human + AI, side by side
 
-This project reflects an AI-native development workflow: people bring the
-ideas and direction, while AI can help explore changes and iterate on the code.
-The logo drawing and image-resizing steps remain repeatable Python code. The
-tokenizer adds toy IDs to the manifest and does not influence the image; a
-trained image model would be a separate project.
+This project uses a human-led, AI-assisted workflow: I set direction, review
+and question the code, check for errors, ask for explanations, make changes,
+and decide what is ready to push. AI can help explore ideas, generate and
+revise code, automate repeatable project tasks and workflows, and report
+progress back to me. The logos are drawn with repeatable Python code; toy
+text-token IDs are for learning and do not affect the images.
 
 ## Tests
 

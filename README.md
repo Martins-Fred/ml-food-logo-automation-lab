@@ -47,7 +47,7 @@ Each entry needs a `name` and `food`; `style` is optional and defaults to
 
 ## Human + AI, side by side
 
-This project uses a human-led, AI-assisted workflow: I set direction, review
+This project reflects an AI-native development workflow: I set direction, review
 and question the code, check for errors, ask for explanations, make changes,
 and decide what is ready to push. AI can help explore ideas, generate and
 revise code, automate repeatable project tasks and workflows, and report
